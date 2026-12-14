@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi Solecito ☀️</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background:linear-gradient(to bottom,#ffdd7a,#ffb347);
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+        }
+
+        .card{
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            max-width:600px;
+            box-shadow:0 0 20px rgba(0,0,0,0.2);
+        }
+
+        h1{
+            color:#ff9900;
+        }
+
+        button{
+            padding:12px 20px;
+            border:none;
+            border-radius:10px;
+            background:#ffb347;
+            cursor:pointer;
+            font-size:16px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Olis Bam mweheheh ☀️</h1>
+
+    <p>
+        Aunque todos te llaman Bam, para mí siempre serás Solecito.
+    </p>
+
+    <button onclick="mostrarMensaje()">
+        Haz clic aquí
+    </button>
+
+    <p id="mensaje"></p>
+</div>
+
+<script>
+function mostrarMensaje(){
+    document.getElementById("mensaje").innerText =
+    "Gracias por iluminar mis días. ☀️";
+}
+</script>
+
+</body>
+</html>
