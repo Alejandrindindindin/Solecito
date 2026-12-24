@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -7,96 +6,116 @@
     <title>Para mi Solecito</title>
 
     <style>
-        body{
-            margin:0;
-            font-family:Arial, sans-serif;
-            background:linear-gradient(to bottom,#ffdd7a,#ffb347);
-            min-height:100vh;
-            display:flex;
-            justify-content:center;
-            align-items:center;
-            text-align:center;
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #ffdd7a, #ffb347);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
         }
 
-        .card{
-            background:white;
-            padding:40px;
-            border-radius:20px;
-            max-width:600px;
-            box-shadow:0 0 20px rgba(0,0,0,0.2);
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 600px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+            margin: 20px;
         }
 
-        h1{
-            color:#ff9900;
+        h1 {
+            color: #ff9900;
         }
 
-        button{
-            padding:12px 20px;
-            border:none;
-            border-radius:10px;
-            background:#ffb347;
-            cursor:pointer;
-            font-size:16px;
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 10px;
+            background: #ffb347;
+            cursor: pointer;
+            font-size: 16px;
         }
 
-#fotos {
-    display: none;
-    margin-top: 20px;
-}
+        /* Fotografías ocultas inicialmente */
 
-.imagen {
-    width: 100%;
-    max-width: 300px;
-    height: auto;
-    border-radius: 15px;
-    margin: 15px 0;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        #fotos {
+            display: none;
+            margin-top: 20px;
+        }
 
-    opacity: 0;
-    transform: translateY(30px);
-}
+        .imagen {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 15px;
+            margin: 15px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            opacity: 0;
+            transform: translateY(30px);
+        }
 
-#fotos.mostrar {
-    display: block;
-}
+        /* Mostrar fotografías */
 
-#fotos.mostrar .imagen {
-    animation: aparecer 1.2s ease forwards;
-}
+        #fotos.mostrar {
+            display: block;
+        }
 
-#fotos.mostrar .imagen:nth-child(2) {
-    animation-delay: 0.5s;
-}
+        #fotos.mostrar .imagen {
+            animation: aparecer 1.2s ease forwards;
+        }
 
-#fotos.mostrar .imagen:nth-child(3) {
-    animation-delay: 1s;
-}
+        /* Animación de cada fotografía */
 
-@keyframes aparecer {
-    from {
-        opacity: 0;
-        transform: translateY(30px);
-    }
+        #fotos.mostrar .imagen:nth-child(2) {
+            animation-delay: 0.5s;
+        }
 
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-        
+        #fotos.mostrar .imagen:nth-child(3) {
+            animation-delay: 1s;
+        }
+
+        #fotos.mostrar .imagen:nth-child(4) {
+            animation-delay: 1.5s;
+        }
+
+        #fotos.mostrar .imagen:nth-child(5) {
+            animation-delay: 2s;
+        }
+
+        #fotos.mostrar .imagen:nth-child(6) {
+            animation-delay: 2.5s;
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
     </style>
 </head>
+
 <body>
 
 <div class="card">
+
     <h1>Olis Bam mweheheh ☀️</h1>
 
     <p>
         Olisss, bam. Primero que nada, quería decirte feliz Navidad. La verdad, el año estaba siendo muy, muy aburrido ehehe, pero pues te conocí a ti. Estoy muy feliz de haber tenido la oportunidad de conocerte y, pues, conocerte aún mejor. Estoy muy feliz y genuinamente no me alcanzan las palabras para describir lo agradecido que estoy de que seas alguien muy importante para mí.
 
-Muchas gracias por pasar tiempo conmigo y también gracias por todas esas risas que compartimos. Me pone muy feliz poder terminar el año y estar seguro de que estarás en el siguiente también. Gracias por siempre ser mi solecito en esos días donde no tenía ganas de hablar y que, al hablar contigo, instantáneamente se me olvidaba por lo que estaba triste.
+        Muchas gracias por pasar tiempo conmigo y también gracias por todas esas risas que compartimos. Me pone muy feliz poder terminar el año y estar seguro de que estarás en el siguiente también. Gracias por siempre ser mi solecito en esos días donde no tenía ganas de hablar y que, al hablar contigo, instantáneamente se me olvidaba por lo que estaba triste.
 
-Gracias por dejarme escuchar esa risa tan linda todos los días y por dejarme sonreír cada que escucho tu voz. Muchas gracias por todo, realmente estoy muy agradecido de tenerte en mi vida.
+        Gracias por dejarme escuchar esa risa tan linda todos los días y por dejarme sonreír cada que escucho tu voz. Muchas gracias por todo, realmente estoy muy agradecido de tenerte en mi vida.
     </p>
 
     <button onclick="mostrarMensaje()">
@@ -104,13 +123,38 @@ Gracias por dejarme escuchar esa risa tan linda todos los días y por dejarme so
     </button>
 
     <p id="mensaje"></p>
+
+    <!-- Las seis fotografías -->
+
+    <div id="fotos">
+
+        <img src="foto1.png" class="imagen" alt="Recuerdo 1">
+
+        <img src="foto2.png" class="imagen" alt="Recuerdo 2">
+
+        <img src="foto3.png" class="imagen" alt="Recuerdo 3">
+
+        <img src="foto4.png" class="imagen" alt="Recuerdo 4">
+
+        <img src="foto5.png" class="imagen" alt="Recuerdo 5">
+
+        <img src="foto6.png" class="imagen" alt="Recuerdo 6">
+
+    </div>
+
 </div>
 
 <script>
-function mostrarMensaje(){
+
+function mostrarMensaje() {
+
     document.getElementById("mensaje").innerText =
     "Gracias por iluminar mis días. ☀️";
+
+    document.getElementById("fotos").classList.add("mostrar");
+
 }
+
 </script>
 
 </body>
